@@ -1,6 +1,6 @@
 # Hi, I'm Ryan Hill
 
-I'm a full stack software engineer with a backend focus and 8+ years of experience building cloud-native SaaS platforms. I work mostly with JavaScript, AWS and serverless architecture.
+I'm a full stack software engineer with a backend focus and 7+ years of experience building cloud-native SaaS platforms. I work mostly with JavaScript, AWS and serverless architecture.
 
 ## Projects
 
