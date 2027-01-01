@@ -8,10 +8,9 @@ I'm a full stack software engineer with a backend focus and 8+ years of experien
   *TypeScript, React, Node.js, WebRTC, Firebase Auth, Drizzle, SQLite*
 - **[Work Day Calendar](https://github.com/Aurous/Work-Day-Calendar)**: a dashboard for the working day, with today's schedule next to the tasks that need attention. Changes appear live without a reload.
   *TypeScript, Nuxt, Vue, Socket.IO, SQLite*
+- **[AWSCloseAuthTab](https://github.com/Aurous/AWSCloseAuthTab)**: a chrome extension that automatically closes completed tabs from AWS VPN.
 - **[qbit-stats](https://github.com/Aurous/qbit-stats)**: a qBittorrent dashboard built for a Raspberry Pi 4 with a HyperPixel 4 display.
   *React, MUI, Python, Socket.IO*
-- **[ISSTracker](https://github.com/Aurous/ISSTracker)** ([demo](https://aurous.github.io/ISSTracker/)): shows where the International Space Station is and who is in space.
-  *TypeScript, React, MUI*
 
 ## Open source contributions
 
